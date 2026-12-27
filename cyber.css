@@ -42,3 +42,6 @@ body.cyber{color-scheme:dark;--bg:#07060f;--ink:#e4f9ff;--mut:#93abc4;--line:#23
 @media(max-width:860px){.cyber h2{font-size:29px}}
 @media(max-width:680px){.cyber .kp button{padding:90px 14px 16px;min-height:196px;justify-content:flex-start}.cyber .anel{left:14px;top:12px;margin:0;width:70px;height:70px}}
 @media(prefers-reduced-motion:reduce){.cyber *,.cyber *::before,.cyber *::after{animation:none!important;transition:none!important}#boot{display:none}#cena b,#cena u{display:none!important}}
+/* barra de rolagem fina, para não apertar o menu */
+.cyber #lado{scrollbar-width:thin;scrollbar-color:#2b3163 transparent}.cyber #lado button{white-space:nowrap}.cyber .marca,.cyber .marca *{white-space:nowrap}
+@media(max-height:760px){.cyber #lado{gap:0}.cyber #lado button{min-height:36px;padding-top:6px;padding-bottom:6px}.cyber #lado hr{margin:5px 8px}}

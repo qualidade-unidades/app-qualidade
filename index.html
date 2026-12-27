@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Qualidade e 5S</title>
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src https://*.supabase.co; base-uri 'none'; form-action 'self'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17141d);--ink:light-dark(#1f1a29,#f1edf6);--mut:light-dark(#625b6e,#b5adc2);--line:light-dark(#dfd9e6,#3b3547);--soft:light-dark(#f3eef8,#231e2d);--pri:light-dark(#62419a,#b99be6);--onpri:light-dark(#fff,#1d1529);--top:light-dark(#62419a,#33234f);--ok:light-dark(#17795e,#5fcfa9);--okb:light-dark(#dcf1e9,#17382e);--wa:light-dark(#8a5a00,#f0c052);--wab:light-dark(#fdf0cc,#3d3011);--no:light-dark(#b3261e,#ff9a90);--nob:light-dark(#fbe1de,#4a201d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+input,select,textarea{width:100%;min-height:44px;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}textarea{min-height:76px;resize:vertical}
+label{display:block;font-weight:600;font-size:14px}label>*{margin-top:4px;font-weight:400;font-size:16px}
+h1{font-size:22px;margin:0;line-height:1.1}h2{font-size:28px;line-height:1.1;margin:0 0 6px}h3{font-size:18px;margin:28px 0 10px}p{margin:0 0 12px;max-width:68ch}
+.mut{color:var(--mut);font-size:14px}.wrap{max-width:1080px;margin:auto;padding-inline:16px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--top);color:#fff}header .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding-block:14px}
+.seg[hidden]{display:none}#sair{border-color:#fff8;color:#fff}.login{max-width:380px;margin:6vh auto}.login label{margin-block:14px}.seg{display:flex;background:#0003;border-radius:9px;padding:3px}.seg button{border:0;background:none;color:#fff;min-height:38px;padding:0 14px;border-radius:7px;font-weight:600}.seg [aria-pressed=true]{background:#fff;color:#4a2f7a}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}nav .wrap{display:flex;overflow-x:auto;gap:2px;scrollbar-width:none}
+nav button{flex:none;border:0;background:none;min-height:48px;padding:0 13px;color:var(--mut);font-weight:600;border-bottom:3px solid transparent}nav [aria-current]{color:var(--pri);border-color:var(--pri)}
+main{padding-block:24px 80px}
+.btn{border:1px solid var(--pri);background:none;color:var(--pri);border-radius:8px;min-height:44px;padding:0 16px;font-weight:600}.btn.p{background:var(--pri);color:var(--onpri)}.btn.s{min-height:36px;padding:0 11px;font-size:14px}.btn.d{border-color:var(--no);color:var(--no)}.btn:disabled{opacity:.5}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-block:12px}
+.rack{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px;background:var(--soft);border-radius:12px;padding:20px 16px 14px;margin-block:16px}
+.tube{border:0;background:none;padding:0;text-align:center;font-size:13px;line-height:1.2;display:flex;flex-direction:column;align-items:center}
+.tube i{display:block;width:34px;height:15px;border-radius:4px 4px 2px 2px}.tube b{display:block;position:relative;width:27px;height:112px;border:2px solid var(--mut);border-top:0;border-radius:0 0 15px 15px;overflow:hidden;background:var(--bg)}.tube u{position:absolute;inset:auto 0 0}.tube strong{margin:7px 0 2px;font-size:16px}
+@media(max-width:620px){.rack{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:18px}.tube b{height:82px}}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line)}.kp div{padding:14px 12px 12px 0}.kp strong{display:block;font-size:30px;line-height:1.1}.kp span{font-size:14px;color:var(--mut)}@media(max-width:620px){.kp{grid-template-columns:1fr 1fr}}
+.li{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--line)}.li>div:first-child{flex:1 1 260px}.li p{margin:0}
+.op{display:flex;gap:6px;flex-wrap:wrap}.op button{min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--bg);border-radius:8px;font-size:14px;font-weight:600}
+.a[aria-pressed=true]{background:var(--okb)!important;color:var(--ok);border-color:var(--ok)!important}.p_[aria-pressed=true]{background:var(--wab)!important;color:var(--wa);border-color:var(--wa)!important}.n[aria-pressed=true]{background:var(--nob)!important;color:var(--no);border-color:var(--no)!important}.x[aria-pressed=true]{background:var(--soft)!important;border-color:var(--mut)!important}
+.tag{display:inline-block;font-size:13px;font-weight:600;border-radius:6px;padding:2px 8px;background:var(--soft)}.tag.g{background:var(--okb);color:var(--ok)}.tag.y{background:var(--wab);color:var(--wa)}.tag.r{background:var(--nob);color:var(--no)}
+.bars{display:flex;align-items:flex-end;gap:8px;height:150px}.bars div{flex:1;text-align:center;font-size:13px;display:flex;flex-direction:column;justify-content:flex-end;height:100%}.bars i{display:block;background:var(--pri);border-radius:4px 4px 0 0;min-height:2px}
+.box{background:var(--soft);border-radius:12px;padding:16px;margin-block:14px}.box p:last-child{margin:0}
+dialog{border:0;border-radius:14px;padding:20px;width:min(620px,94vw);background:var(--bg);color:var(--ink)}dialog::backdrop{background:#0008}
+#msg{position:fixed;left:50%;bottom:20px;translate:-50%;background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:9px;z-index:9;max-width:92vw}#msg:empty{display:none}
+pre{white-space:pre-wrap;font:inherit;margin:0}
+</style>
+<header><div class="wrap"><h1>Qualidade e 5S</h1><div class="seg" id="seg" role="group" aria-label="Unidade"></div><button id="sair" class="btn s" data-act="sair" hidden>Sair</button></div></header>
+<nav aria-label="Seções"><div class="wrap" id="nav"></div></nav>
+<main class="wrap" id="main"><p>Carregando seus dados…</p></main>
+<dialog id="dlg" aria-label="Ação"></dialog><div id="msg" role="status"></div>
+<script src="supabase.js"></script><script src="config.js"></script><script src="app.js"></script></body></html>
